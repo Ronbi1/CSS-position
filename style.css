@@ -1,25 +1,28 @@
-.corner-text {
-    position: fixed;
+div.corner-text {
+    position: absolute;
     top: 10px;
-    left: 0;
     font-size: 32px;
     font-weight: bold;
 
 }
 
-#image-container {
-    position: absolute;
-    /* width: 30%;
-    height: 40%; */
-    background-color: black;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+div.page-center {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+div.image-container {
+    position: relative;
+    display: inline-block;
+    border: 2px solid black;
+    width: 50vw;
+    max-width: 800px;
 
 }
 
-.image-text {
+div.image-text {
 
     position: absolute;
     font-weight: bold;
@@ -29,9 +32,12 @@
 }
 
 
-#cat {
-    margin: auto;
+img.cat {
+    width: 100%;
+    height: auto;
+    display: block;
 }
+
 
 
 #top-left {
